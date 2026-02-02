@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Exam Form</title>
+</head>
+<body>
+    <h1> Student Exam Form</h1>
+    <form action="home.html" method="get">
+    <!--username text-->
+        <p>
+            <label for="username">Username; </label>
+        <input type="text" name="Username" id="username" placeholder="enter username here" required>
+    </p>
+    <!--password input-->
+    <p>
+        <label for="Password">Password;</label>
+    <input type="password" name="Password" id="Password"placeholder= "enter password here" required>
+    </p>
+    <!--email input-->
+<p>
+    <label for="Email">Email</label>
+    <input type="email" name="email" id="email"placeholder="enter email here"required>
+</p>
+<!-- Radio button -->
+<p>
+<label for="Gender">Gender</label> <br>
+<input type="radio" name="Gender" id="Gender" value="male"> Male <br>
+<input type="radio" name="Gender" id="Gender" value="Female"> Female
+
+</p>
+<!--Check boxes-->
+<p>
+    <label for="Hobbies">Hobbies</label> <br>
+<input type="checkbox" name="checkbox" id="checkbox" value="reading"> Reading <br>
+<input type="checkbox" name="checkbox" id="checkbox" value="dancing"> Dancing<br>
+<input type="checkbox" name="checkbox" id="checkbox" value="Singing"> Singing <br>
+<input type="checkbox" name="checkbox" id="checkbox" value="hiking"> Hiking<br>
+<input type="checkbox" name="checkbox" id="checkbox" value="trekking"> Trekking <br>
+<input type="checkbox" name="checkbox" id="checkbox" value="coding"> Coding <br>
+</p>
+
+<!--Dropdown Menu-->
+<p>
+    <label for="country">Select Destination</label>
+    <select name="country" id="country">
+        <option value="" Select destination></option>
+        <option value="Spain">Spain</option>
+        <option value="France">France</option>
+        <option value="Germany">Germany</option>
+        <option value="India">India</option>
+        <option value="Maldieves">Maldieves</option>
+        
+    </select>
+
+</p>
+
+<P>
+    <label for="description">Write about yourselt</label> <br>
+    <textarea name="description" id="description" rows="5" cols="30"></textarea>
+</P>
+<!--submission input-->
+<P>
+    <button type="submit"> submit</button>
+</P>
+
+    </form>
+</body>
+</html>
